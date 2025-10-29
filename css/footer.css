@@ -1,0 +1,24 @@
+.footer {
+    width: 90%;
+    background: var(--color-gray);
+    padding: 40px 24px 20px;
+    height: 100%
+}
+
+.footer_text {
+    text-align: center;
+    color:var(--color-milk);
+    line-height: 1.8;}
+
+@media (max-width: 768px) {
+    .footer_content {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+    .footer {
+    padding: 24px 16px 16px;
+  }
+}

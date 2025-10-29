@@ -1,0 +1,40 @@
+.main_nav {
+    background: var(--color-gray);
+    border-bottom: 10px solid var(--color-black);
+    padding: 0 24px;
+}
+
+.main_nav_list {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.main_nav_link {
+    position: relative;
+    display: block;
+    padding: 18px 24px;
+    color: var(--color-white);
+}
+
+.main_nav_link:hover {
+    background: var(--color-milk);
+    color: var(--color-red);
+}
+
+.main_nav_link:hover::before {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .main_nav_list {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+@media (max-width: 480px) {
+    .main_nav {
+    padding: 0 16px;
+  }
+}
